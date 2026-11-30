@@ -1,0 +1,22 @@
+manifestVersion: 1
+id: cody-dashdot
+category: developer
+name: Dashdot
+version: "6.3.4"
+tagline: Free space and health for every drive
+description: >-
+  A simple dashboard for your Umbrel. Shows storage for every drive, including USB drives,
+  plus CPU, memory and network. Reads the system only; it cannot change files.
+developer: MauriceNino
+website: https://getdashdot.com
+repo: https://github.com/MauriceNino/dashdot
+support: https://github.com/MauriceNino/dashdot/issues
+port: 3011
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submitter: cody
+submission: ""
